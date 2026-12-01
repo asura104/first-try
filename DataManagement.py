@@ -1,7 +1,13 @@
-import SqlXPython as sql
-
-#sql.cursor.execute('select * from students')
-import PysqlConn as p
+import pyodbc
+conn = pyodbc.connect(
+    'DRIVER={ODBC Driver 18 for SQL Server};'
+    'SERVER=localhost\\SQLEXPRESS;'
+    'DATABASE=Anshik;'
+    'Trusted_Connection=yes;'
+    'TrustServerCertificate=yes;'
+    
+)
+cursor=conn.cursor()
  
  
 def create_table():
